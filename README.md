@@ -8,6 +8,10 @@ Yeah, Dvorak offers ergonomic advantages, but most software and games defaults
 to QWERTY. For me, sticking with QWERTY ensures maximum compatibility without
 having to constantly remap keys.
 
+Use qwerty-seine-a if you want to have number on the first layer. Good if you
+play games, since some of them are expecting you to have numbers in the number
+row.
+
 ## Why Dvorak?
 
 I decided to add this after I noticed that ```CREATE DATABASE``` is typed fully
