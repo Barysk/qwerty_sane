@@ -11,7 +11,7 @@ TYPE="SYSTEMWIDE"
 
 systemwidelly () {
 	# Comment this out if you don't want qwerty variant
-	if sudo cp "./layouts/qwerty-seine" /usr/share/X11/xkb/symbols/; then
+	if sudo cp "./layouts/qwerty-seine" /usr/share/X11/xkb/symbols/qwerty-seine; then
 		echo "QWERTY variant installed"
 	fi
 
